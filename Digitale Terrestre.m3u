@@ -1,0 +1,283 @@
+#EXTM3U
+#EXTINF:10800,1 - Rai 1
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,2 - Rai 2
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,3 - Rai 3
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,4 - Rete 4
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-r4/r4-clr.isml/manifest.mpd
+#EXTINF:0,5 - Canale 5
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/manifest.mpd
+#EXTINF:0,6 - Italia 1
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest.mpd
+#EXTINF:0,7 - LA7
+#EXTVLCOPT:network-caching=1000
+https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
+#EXTINF:0,8 - TV8
+#EXTVLCOPT:network-caching=1000
+https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11223/tv8web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
+#EXTINF:0,9 - NOVE
+#EXTVLCOPT:network-caching=1000
+https://d31mw7o1gs0dap.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-y5pbi2sq9r609/NOVE_IT.m3u8
+#EXTINF:0,10 - Primocanale
+#EXTVLCOPT:network-caching=1000
+https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
+#EXTINF:0,11 - Telenord
+#EXTVLCOPT:network-caching=1000
+https://5f22d76e220e1.streamlock.net:443/telenord/telenord/playlist.m3u8
+#EXTINF:0,12 - [101] Rai 4K (HbbTV)
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10/playlist.m3u8
+#EXTINF:0,13 - 20 Mediaset
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/manifest.mpd
+#EXTINF:0,14 - Rai 4
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,15 - Iris
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/manifest.mpd
+#EXTINF:0,16 - Rai 5
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,17 - Rai Movie
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747002&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,18 - Rai Premium
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,19 - Cielo
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/11219/cieloweb/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
+#EXTINF:0,20 - Twenty Seven
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
+#EXTINF:0,21 - TV2000
+#EXTVLCOPT:network-caching=1000
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:0,22 - LA7 Cinema
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/la7d/browser-dash/la7d.mpd
+#EXTINF:0,23 - La 5
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/manifest.mpd
+#EXTINF:0,24 - Real Time
+#EXTVLCOPT:network-caching=1000
+https://d3562mgijzx0zq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kizqtzpvvl3i8/Realtime_IT.m3u8
+#EXTINF:0,25 - QVC
+#EXTVLCOPT:network-caching=1000
+https://qrg.akamaized.net/hls/live/2017383/lsqvc1it/master.m3u8
+#EXTINF:0,26 - Food Network
+#EXTVLCOPT:network-caching=1000
+https://dk3okdd5036kz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-o4pw0nc02sthz/Foodnetwork_IT.m3u8
+#EXTINF:0,27 - Cine34
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/manifest.mpd
+#EXTINF:0,28 - FOCUS
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-fu/fu-clr.isml/manifest.mpd
+#EXTINF:0,29 - RTL 102.5
+#EXTVLCOPT:network-caching=1000
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_video.m3u8
+#EXTINF:0,30 - Discovery TV
+#EXTVLCOPT:network-caching=1000
+https://d24aqelmrau4kx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l1oas691aj7p2/WBTV_IT.m3u8
+#EXTINF:0,31 - Giallo
+#EXTVLCOPT:network-caching=1000
+https://d9fqo6nfqlv2h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ulukbrgm1n3yb/Giallo_IT.m3u8
+#EXTINF:0,32 - Top Crime
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/manifest.mpd
+#EXTINF:0,33 - Boing
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/manifest.mpd
+#EXTINF:0,34 - K2
+#EXTVLCOPT:network-caching=1000
+https://d1pmpe0hs35ka5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-39hsskpppgf72/K2_IT.m3u8
+#EXTINF:0,35 - Rai Gulp
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746953&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,36 - Rai Yoyo
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,37 - Frisbee
+#EXTVLCOPT:network-caching=1000
+https://d6m7lubks416z.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zmbstsedxme9s/Frisbee_IT.m3u8
+#EXTINF:0,38 - Cartoonito
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-la/la-clr.isml/manifest.mpd
+#EXTINF:0,39 - Super!
+#EXTVLCOPT:network-caching=1000
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+#EXTINF:0,40 - Rai News 24
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,41 - Italia 2
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-i2/i2-clr.isml/manifest.mpd
+#EXTINF:0,42 - Sky TG24
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://hlslive-web-gcdn-skycdn-it.akamaized.net/TACT/12221/web/master.m3u8?hdnts=st=1764666351~exp=1829466206~acl=/*~hmac=b0e9165b6c55027903ad103c8219f363d8765eb300c0d9a339e9767fc3509556
+#EXTINF:0,43 - TGCOM 24
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-kf/kf-clr.isml/manifest.mpd
+#EXTINF:0,44 - DMAX
+#EXTVLCOPT:network-caching=1000
+https://d2j2nqgg7bzth.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-02k1gv1j0ufwn/DMAX_IT.m3u8
+#EXTINF:0,45 - Rai Storia
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,46 - Mediaset Extra
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msf.cdn.mediaset.net/live/ch-kq/kq-clr.isml/manifest.mpd
+#EXTINF:0,47 - HGTV - Home&Garden
+#EXTVLCOPT:network-caching=1000
+https://d1tidto9vz737l.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-joaw4f4kh2en1/HGTV_IT.m3u8
+#EXTINF:0,48 - Rai Scuola
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,49 - Rai Sport + HD
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,50 - Discovery Turbo
+#EXTVLCOPT:network-caching=1000
+https://d205m6k582pec4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-asg5puyzdtnqu/Motortrend_IT.m3u8
+#EXTINF:0,51 - Sportitalia
+#EXTVLCOPT:network-caching=1000
+https://edge-001.streamup.eu/sportitalia/sihd_abr2/sportitalia/sihd_720p/playlist.m3u8
+#EXTINF:0,52 - IL 61
+#EXTVLCOPT:network-caching=1000
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+#EXTINF:0,53 - Donna TV
+#EXTVLCOPT:network-caching=1000
+https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
+#EXTINF:0,54 - Supertennis
+#EXTVLCOPT:network-caching=1000
+https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
+#EXTINF:0,55 - ALMA TV
+#EXTVLCOPT:network-caching=1000
+https://streaming.softwarecreation.it/AlmaTv/AlmaTv/playlist.m3u8
+#EXTINF:0,56 - Radio 105 TV
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msr.cdn.mediaset.net/live/ch-ec/ec-clr.isml/manifest.mpd
+#EXTINF:0,57 - R101 TV
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msr.cdn.mediaset.net/live/ch-er/er-clr.isml/manifest.mpd
+#EXTINF:0,58 - Deejay TV
+#EXTVLCOPT:network-caching=1000
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:0,59 - RadioItaliaTV
+#EXTVLCOPT:network-caching=1000
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
+#EXTINF:0,60 - RADIO KISS KISS TV
+#EXTVLCOPT:network-caching=1000
+https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
+#EXTINF:0,61 - Rai Radio 2 Visual
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=5674080&output=7&forceUserAgent=raiplayappletv
+#EXTINF:0,62 - RTL 102.5 News
+#EXTVLCOPT:network-caching=1000
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
+#EXTINF:0,63 - VIRGIN RADIO
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest.mpd
+#EXTINF:0,64 - RADIOFRECCIA
+#EXTVLCOPT:network-caching=1000
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
+#EXTINF:0,65 - RDS Social TV
+#EXTVLCOPT:network-caching=1000
+https://stream.rdstv.radio/index.m3u8
+#EXTINF:0,66 - RADIO ZETA
+#EXTVLCOPT:network-caching=1000
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist_video.m3u8
+#EXTINF:0,67 - Radio Capital TV
+#EXTVLCOPT:network-caching=1000
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
+#EXTINF:0,68 - M2O TV
+#EXTVLCOPT:network-caching=1000
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
+#EXTINF:0,69 - RMC
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+#EXTVLCOPT:network-caching=1000
+https://live03-col.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/manifest.mpd
+#EXTINF:0,70 - AutoMoto
+#EXTVLCOPT:network-caching=1000
+https://3f70a96a11dd4da88ee87c52fdd0521c.msvdn.net/live/S75749031/EYqrcmlFWlJD/manifest.mpd
+#EXTINF:0,71 - Radio TV Serie A 
+#EXTVLCOPT:network-caching=1000
+https://tr.legaseriea-live1.cdn.netrw.it/seriea/restreamer/seriea_client/gpu-a-c0-8/restreamer/outgest/84d19a87-f82f-4aa2-80cd-2ab1105eac79/manifest.m3u8
+#EXTINF:0,72 - Radio Norba TV 
+#EXTVLCOPT:network-caching=1000
+https://router.xdevel.com/video0s975885-462/stream/playlist_dvr.m3u8
+#EXTINF:0,73 - MAN-GA
+#EXTVLCOPT:network-caching=1000
+https://streamcdnr12-c65b9e710bde44819015af98e72cd7ab.msvdn.net/live/S93572876/aILSQPYFY3pF/playlist.m3u8
+#EXTINF:0,74 - Super SIX
+#EXTVLCOPT:network-caching=1000
+https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
+#EXTINF:0,75 - Euro TV 
+#EXTVLCOPT:network-caching=1000
+https://5f22d76e220e1.streamlock.net:443/eurotv/eurotv/playlist.m3u8
+#EXTINF:0,76 - Iunior TV 
+#EXTVLCOPT:network-caching=1000
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
+#EXTINF:0,77 - Rete Mia
+#EXTVLCOPT:network-caching=1000
+https://5db313b643fd8.streamlock.net/rete/rete/playlist.m3u8
+#EXTINF:0,78 - 7Gold
+#EXTVLCOPT:network-caching=1000
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
+#EXTINF:0,79 - Rakuten Film TV
+#EXTVLCOPT:network-caching=1000
+https://d4a4999341764c67a67e9ec9eb3790ab.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5984/master.m3u8
+#EXTINF:0,80 - Videolina
+#EXTVLCOPT:network-caching=1000
+https://7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/videolina/videolina_live/videolina_live/playlist.m3u8
+#EXTINF:77,81 - RSI La1 (stream mdp)
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/rsila1hd/browser-dash/rsila1hd.mpd
+#EXTINF:264,82 - RSI La2 (stream mdp)
+#EXTVLCOPT:network-caching=1000
+https://viamotionhsi.netplus.ch/live/eds/rsila2hd/browser-dash/rsila2hd.mpd
